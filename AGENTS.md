@@ -1,1 +1,3 @@
 Single writer; one branch/PR per vertical outcome; resume the existing PR for fixes; verify the current integration baseline before editing.
+
+For substantive AI, quantitative research, transaction intelligence and decision-science tasks, read docs/research/RESEARCH_QUALITY_GATE.md before implementation. Include its evidence contract, realistic failure scenarios, reproducible experiment status and adversarial review in the PR. Preserve all existing security, data-access, release and approval boundaries. Do not use real financial data or confidential external project details in this public repository. Do not claim an experiment ran or a model improved without evidence. Documentation alone cannot satisfy model validation or authorize deployment.
